@@ -1,4 +1,4 @@
-# L3 Disk Explorer
+# ![](https://github.com/bml3mk5/L3DiskEx/blob/master/src/res/l3diskex.png) L3 Disk Explorer
 
 ### L3ディスクエクスプローラは、レトロPC用に作成されたフロッピーディスクイメージ内部のファイルにアクセスするためのアプリケーションです。
 
