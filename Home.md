@@ -4,6 +4,8 @@
 
 ![l3diskex_scr050](https://github.com/bml3mk5/L3DiskEx/assets/99339286/f9ee5c86-0251-47a7-ae3f-1c9b6c1e149a)
 
+### [ダウンロード](https://github.com/bml3mk5/L3DiskEx/releases)
+
 対応している DISK BASIC / OS：
 
 日立 LEVEL-3 DISK BASIC / 日立 S1 DISK BASIC /
@@ -39,6 +41,8 @@ MDOS
 
 -----
 ### L3 Disk Explorer is an application in order to access to files in a floppy disk image for retro computer and operating system.
+
+### [Downloads](https://github.com/bml3mk5/L3DiskEx/releases)
 
 Supported DISK BASIC / OS：
 
