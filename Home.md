@@ -25,6 +25,7 @@ OS-9 Level I/II /
 CP/M Ver.2.2 /
 アップル DOS 3.3 /
 アップル ProDOS 8/16 /
+アップル Macintosh HFS (※読み出しのみ) /
 コモドール 1541 DOS (Commodore 64) /
 コモドール Amiga DOS / AROS /
 ソード M68 KDOS (FDOS) /
@@ -63,6 +64,7 @@ OS-9 Level I/II /
 CP/M Ver.2.2 /
 Apple DOS 3.3 /
 Apple ProDOS 8/16 /
+Apple Macintosh HFS (* Read only) /
 Commodore 1541 DOS (Commodore 64) /
 Commodore Amiga DOS / AROS /
 SORD M68 KDOS (FDOS) /
